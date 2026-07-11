@@ -22,7 +22,7 @@ async function testConnection() {
     conn.release();
     logger.info('MySQL connection pool established');
   } catch (err) {
-    logger.error(`MySQL connection failed: ${err.message}`);
+    logger.error(`MySQL connection error: ${err.message}`);
     throw err;
   }
 }
